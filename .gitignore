@@ -1,2 +1,9 @@
 bin/
 obj/
+.vs/
+.exe
+.dll
+.pdb
+.NET files
+.deps.json
+.runtimeconfig.json
